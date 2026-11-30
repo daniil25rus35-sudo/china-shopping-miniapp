@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-01",
+  "images": [
+    {
+      "id": "mi-20261130-25802",
+      "filename": "2026-12-01-school-mi-20261130-25802.jpg",
+      "image_sha256": "dd1ae5b0571535b7aed206f21297787a32354a1cc37be898c98411091f28a3be",
+      "source": "https://www.mi.com/shop/buy?product_id=25802",
+      "photo": "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/7F82B02EFD7709776D9FE039F2A7D2B2_1793086409418.png"
+    },
+    {
+      "id": "mi-20261130-24645",
+      "filename": "2026-12-01-school-mi-20261130-24645.jpg",
+      "image_sha256": "f83c8f827f175a98810f216b80c5d88beb58a2136936aedc0197f1402b2288c7",
+      "source": "https://www.mi.com/shop/buy?product_id=24645",
+      "photo": "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/D0E10BCEEBC7A9BA1F00DF89235F4167_1782465393271.png"
+    },
+    {
+      "id": "mi-20261130-24647",
+      "filename": "2026-12-01-school-mi-20261130-24647.jpg",
+      "image_sha256": "2c8c27aacfb42bce012210ecedadff553d8e14013134d24a615f70c19831e966",
+      "source": "https://www.mi.com/shop/buy?product_id=24647",
+      "photo": "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/2FC96B2704B05D6A9F299C442573EE77_1779282049550.png"
+    },
+    {
+      "id": "mi-20261130-23966",
+      "filename": "2026-12-01-school-mi-20261130-23966.jpg",
+      "image_sha256": "f35bd296d2b19a9cb6957d79594e85d9672c5073f2592fd731ec8c9a53ab21b8",
+      "source": "https://www.mi.com/shop/buy?product_id=23966",
+      "photo": "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/0FFC74784BD270749F13FCDA96D3A109_1776683191291.png"
+    },
+    {
+      "id": "mi-20261130-23261",
+      "filename": "2026-12-01-school-mi-20261130-23261.jpg",
+      "image_sha256": "2e4196ee093f68b3d175b48ad036e2a39392f88b131aac553700e677bbf517b1",
+      "source": "https://www.mi.com/shop/buy?product_id=23261",
+      "photo": "https://cdn.cnbj1.fds.api.mi-img.com/mi-mall/2575b000926de41a7972bf6c3248dce3.png"
+    },
+    {
+      "id": "mi-20261130-23260",
+      "filename": "2026-12-01-school-mi-20261130-23260.jpg",
+      "image_sha256": "deff4be33ece443fdcd3904c9d4f4638cfd4071cf7d9420272ce0df7a0bf6342",
+      "source": "https://www.mi.com/shop/buy?product_id=23260",
+      "photo": "https://cdn.cnbj1.fds.api.mi-img.com/mi-mall/a3a425ba2f4214175e87de66c1e12948.png"
+    },
+    {
+      "id": "mi-20261130-22137",
+      "filename": "2026-12-01-evening-mi-20261130-22137.jpg",
+      "image_sha256": "68e5ad202e3816047d5542ff074be79c9267c5749a31e90434ce3e75cd6c3351",
+      "source": "https://www.mi.com/shop/buy?product_id=22137",
+      "photo": "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/A5A2D7F1CAAE430199662A8FB22EBD1D_1769570182491.png"
+    },
+    {
+      "id": "mi-20261130-22419",
+      "filename": "2026-12-01-evening-mi-20261130-22419.jpg",
+      "image_sha256": "dfac9b2a93ba5305b531b08fa8af9b62aca898ec377bfaf0136a1431aaf7d1fd",
+      "source": "https://www.mi.com/shop/buy?product_id=22419",
+      "photo": "https://cdn.cnbj1.fds.api.mi-img.com/nr-pub/202512252018_e3a577582997f1aff944d4175cc5698a.png"
+    },
+    {
+      "id": "mi-20261130-25768",
+      "filename": "2026-12-01-evening-mi-20261130-25768.jpg",
+      "image_sha256": "b05b7f11c117e866e53de127937dd45ac0a3f49ded259f822d8d8f6d0fef47b7",
+      "source": "https://www.mi.com/shop/buy?product_id=25768",
+      "photo": "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/6E4D252A7446BA928BB90D4177A33931_1792396816824.png"
+    },
+    {
+      "id": "mi-20261130-25306",
+      "filename": "2026-12-01-evening-mi-20261130-25306.jpg",
+      "image_sha256": "f37700959553a2c4be0c03481b68811292cdecf4571961b4f3fe0523c03c3950",
+      "source": "https://www.mi.com/shop/buy?product_id=25306",
+      "photo": "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/BB82B036449059168AB1F6CDAAA68F5D_1788487645406.png"
+    },
+    {
+      "id": "mi-20261130-24629",
+      "filename": "2026-12-01-evening-mi-20261130-24629.jpg",
+      "image_sha256": "bf39c5f8b16168d9de9656e09343ca4e76e1be5c775c7fe34906b008196ac834",
+      "source": "https://www.mi.com/shop/buy?product_id=24629",
+      "photo": "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/C67A95D99B6D270B7018A68BE9A7E558_1779279507450.jpg"
+    },
+    {
+      "id": "mi-20261130-23408",
+      "filename": "2026-12-01-evening-mi-20261130-23408.jpg",
+      "image_sha256": "ddf5a49d4f4ea527ef5ee6d518dc3d79b0795f15b9a7cb159f208e1e64195cef",
+      "source": "https://www.mi.com/shop/buy?product_id=23408",
+      "photo": "https://cdn.cnbj1.fds.api.mi-img.com/nr-upload-outer/EEA65058C294A1F031CCBCEC7B6CDD30_1773902792482.png"
+    }
+  ],
+  "failed": []
+}
