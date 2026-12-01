@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-01",
+  "slot": "evening",
+  "slug": "smart-glasses",
+  "photos": [
+    {
+      "local": "2026-12-01-evening-smart-glasses.jpg",
+      "sha256": "7b6ec9fd2ea3573775589cdf372579eaf2e81a91f331f7e201bf6cb7db533d90",
+      "rights_confirmed": true,
+      "source": "https://commons.wikimedia.org/wiki/File:WAIC_2025_-_Alibaba_Quark_Glasses_02.jpg",
+      "credit": "Xuthoria / Wikimedia Commons, WAIC 2025, Shanghai. CC BY-SA 4.0; resized and editorial layout, derivative CC BY-SA 4.0; attribution and license on image."
+    }
+  ]
+}
