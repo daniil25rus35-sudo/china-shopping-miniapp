@@ -1,0 +1,62 @@
+name: Prepare approved editorial media
+on:
+  push:
+    branches: [main]
+    paths: ['editorial-media/requests/*.json']
+permissions:
+  contents: write
+concurrency:
+  group: prepare-public-instagram-media
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==12.1.1
+      - run: python -m unittest -v test_prepare_instagram_media test_prepare_editorial_media
+      - name: Save approved editorial media to both sender paths
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          mapfile -t requests < <(git diff --name-only --diff-filter=A "$BEFORE" HEAD -- editorial-media/requests/)
+          [[ "${#requests[@]}" == 1 ]]
+          request="${requests[0]}"
+          [[ "$request" =~ ^editorial-media/requests/[0-9]{4}-[0-9]{2}-[0-9]{2}-(morning|school|evening)-[a-z0-9-]+\.json$ ]]
+          DAY=$(TZ=Asia/Vladivostok date +%F)
+          [[ "${request##*/}" == "$DAY-"* ]]
+          python - "$request" "$DAY" <<'PY'
+          import json, sys
+          from pathlib import Path
+          p=Path(sys.argv[1])
+          q=json.loads(p.read_text())
+          assert q["date"]==sys.argv[2]
+          assert p.stem==f'{q["date"]}-{q["slot"]}-{q["slug"]}'
+          PY
+          python prepare_editorial_media.py --request "$request" --output prepared-editorial --local-root editorial-media/approved-input
+          mkdir -p instagram-media editorial-media
+          manifest="editorial-media/manifest-${request##*/}"
+          test ! -e "$manifest"
+          for file in prepared-editorial/*.jpg; do
+            name="${file##*/}"
+            for dest in editorial-media instagram-media; do
+              test ! -e "$dest/$name"
+              cp "$file" "$dest/$name"
+              git add -- "$dest/$name"
+            done
+          done
+          cp prepared-editorial/manifest.json "$manifest"
+          git add -- "$manifest"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Prepare approved editorial photos"
+          git push origin HEAD:main
+          echo "PUBLIC MEDIA COMMIT $(git rev-parse HEAD)"
+          cat "$manifest"
