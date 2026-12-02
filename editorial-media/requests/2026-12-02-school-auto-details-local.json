@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-02",
+  "slot": "school",
+  "slug": "auto-details-local",
+  "photos": [
+    {
+      "local": "2026-12-02-school-auto-details-01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Smartphone_mounted_on_car_dashboard_during_a_drive_in_a_modern_vehicle_with_a_focus_on_navigation_use.jpg",
+      "credit": "Nenad Stojković (Shixart1985), 11.04.2026, CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/; JPEG resize/padding",
+      "rights_confirmed": true,
+      "sha256": "e11334b455901686da182427da4fe237c0cfef81d5072b9ae062aade0678622d"
+    },
+    {
+      "local": "2026-12-02-school-auto-details-02.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Carlyle_12-24_Volt_Jump_Starter_Sonoma_2026.jpg",
+      "credit": "TaurusEmerald, 19.07.2026, CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/; JPEG, resize/padding; same license",
+      "rights_confirmed": true,
+      "sha256": "4ef749447c393a22f8d8f48e15137b2e70f0563e79ff7cb3ea4050858e9ee736"
+    },
+    {
+      "local": "2026-12-02-school-auto-details-03.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Car_Dashcam.jpg",
+      "credit": "Danielrayyan09, 20.06.2026, CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/; JPEG resize/padding",
+      "rights_confirmed": true,
+      "sha256": "e862288f309358c178aee49601b1ae43485f36c75941821e93526defc72143b1"
+    },
+    {
+      "local": "2026-12-02-school-auto-details-04.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Xiaomi_Mi_Portable_Air_Compressor_1S.jpg",
+      "credit": "Jacek Halicki, 31.03.2023, CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/; JPEG resize/padding; same license",
+      "rights_confirmed": true,
+      "sha256": "3d2b112f306d1260934e3f4a62aaed4426a879ef990284124be64b9d69cd1558"
+    },
+    {
+      "local": "2026-12-02-school-auto-details-05.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ugreen_car_charger_USB-C_USB-A_30W_25845.jpg",
+      "credit": "Qurren, 23.09.2024, CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/; JPEG resize/padding; same license",
+      "rights_confirmed": true,
+      "sha256": "df0573288c5b16dbfbb02704775ad922cb758a9709312e09a4a07f827c83020b"
+    },
+    {
+      "local": "2026-12-02-school-auto-details-06.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Multimetr.jpg",
+      "credit": "Gulhayoziyodullayeva, 01.04.2024, CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/; JPEG resize/padding",
+      "rights_confirmed": true,
+      "sha256": "0c26e76357ec419e57f61d8b987bada473eb13281c6573ba4b215fad14a32289"
+    }
+  ]
+}
