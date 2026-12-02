@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-02",
+  "slot": "school",
+  "slug": "auto-details",
+  "photos": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Smartphone_mounted_on_car_dashboard_during_a_drive_in_a_modern_vehicle_with_a_focus_on_navigation_use.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Smartphone_mounted_on_car_dashboard_during_a_drive_in_a_modern_vehicle_with_a_focus_on_navigation_use.jpg",
+      "credit": "Nenad Stojković (Shixart1985), 11.04.2026, CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/; JPEG resize/padding",
+      "rights_confirmed": true,
+      "sha256": "3a6d39e1e968f262aad0e2e8a7671ebcc4a42f115ef5cde19224eb346908da8d"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Carlyle_12-24_Volt_Jump_Starter_Sonoma_2026.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Carlyle_12-24_Volt_Jump_Starter_Sonoma_2026.jpg",
+      "credit": "TaurusEmerald, 19.07.2026, CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/; JPEG, resize/padding; same license",
+      "rights_confirmed": true,
+      "sha256": "efd4822b76dc26556d5567425f0ddd81e210e1d3021843646783cfc233272fb9"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Car_Dashcam.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Car_Dashcam.jpg",
+      "credit": "Danielrayyan09, 20.06.2026, CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/; JPEG resize/padding",
+      "rights_confirmed": true,
+      "sha256": "9d5820b4bcf27fd40c17ed4eec4f112cc41dd9015b7935f5403089c5df244a69"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/2023_Xiaomi_Mi_Portable_Air_Compressor_1S.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Xiaomi_Mi_Portable_Air_Compressor_1S.jpg",
+      "credit": "Jacek Halicki, 31.03.2023, CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/; JPEG resize/padding; same license",
+      "rights_confirmed": true,
+      "sha256": "9ba48642201109b98de18d33dedc3fd2d4904996733e5edd0f5aa85665f84287"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Ugreen_car_charger_USB-C_USB-A_30W_25845.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ugreen_car_charger_USB-C_USB-A_30W_25845.jpg",
+      "credit": "Qurren, 23.09.2024, CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/; JPEG resize/padding; same license",
+      "rights_confirmed": true,
+      "sha256": "86a516de24d14dfbee43e24246a482cb25438f6bfcf04c911810ccc518de5e6d"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Multimetr.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Multimetr.jpg",
+      "credit": "Gulhayoziyodullayeva, 01.04.2024, CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/; JPEG resize/padding",
+      "rights_confirmed": true,
+      "sha256": "0409055095a78fe7642b52a7f71fb15e88e3ff5b16a21e89216a0cd924caf962"
+    }
+  ]
+}
