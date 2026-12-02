@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-02",
+  "slot": "school",
+  "slug": "auto-details-local",
+  "images": [
+    {
+      "filename": "2026-12-02-school-auto-details-local-01.jpg",
+      "image_sha256": "e11334b455901686da182427da4fe237c0cfef81d5072b9ae062aade0678622d",
+      "source": "https://commons.wikimedia.org/wiki/File:Smartphone_mounted_on_car_dashboard_during_a_drive_in_a_modern_vehicle_with_a_focus_on_navigation_use.jpg",
+      "credit": "Nenad Stojković (Shixart1985), 11.04.2026, CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/; JPEG resize/padding"
+    },
+    {
+      "filename": "2026-12-02-school-auto-details-local-02.jpg",
+      "image_sha256": "4ef749447c393a22f8d8f48e15137b2e70f0563e79ff7cb3ea4050858e9ee736",
+      "source": "https://commons.wikimedia.org/wiki/File:Carlyle_12-24_Volt_Jump_Starter_Sonoma_2026.jpg",
+      "credit": "TaurusEmerald, 19.07.2026, CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/; JPEG, resize/padding; same license"
+    },
+    {
+      "filename": "2026-12-02-school-auto-details-local-03.jpg",
+      "image_sha256": "e862288f309358c178aee49601b1ae43485f36c75941821e93526defc72143b1",
+      "source": "https://commons.wikimedia.org/wiki/File:Car_Dashcam.jpg",
+      "credit": "Danielrayyan09, 20.06.2026, CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/; JPEG resize/padding"
+    },
+    {
+      "filename": "2026-12-02-school-auto-details-local-04.jpg",
+      "image_sha256": "9b2a59c63a135ead0d6965095578e4a14fe1e9e3d55cd90d87af30f26fd9a58f",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Xiaomi_Mi_Portable_Air_Compressor_1S.jpg",
+      "credit": "Jacek Halicki, 31.03.2023, CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/; JPEG resize/padding; same license"
+    },
+    {
+      "filename": "2026-12-02-school-auto-details-local-05.jpg",
+      "image_sha256": "df0573288c5b16dbfbb02704775ad922cb758a9709312e09a4a07f827c83020b",
+      "source": "https://commons.wikimedia.org/wiki/File:Ugreen_car_charger_USB-C_USB-A_30W_25845.jpg",
+      "credit": "Qurren, 23.09.2024, CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/; JPEG resize/padding; same license"
+    },
+    {
+      "filename": "2026-12-02-school-auto-details-local-06.jpg",
+      "image_sha256": "e9d27135c319fdfc3cf3ce9b65132ed5633a80c10362c10defc9e717848146df",
+      "source": "https://commons.wikimedia.org/wiki/File:Multimetr.jpg",
+      "credit": "Gulhayoziyodullayeva, 01.04.2024, CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/; JPEG resize/padding"
+    }
+  ],
+  "failed": []
+}
