@@ -1,0 +1,545 @@
+{
+  "notice": "Archival educational illustrations, not owner brand photography or current product offers. Attribution and license apply to each derivative; CHINA SHOPPING watermark denotes editorial formatting only, not ownership or endorsement.",
+  "images": [
+    {
+      "day": "05",
+      "slot": "morning",
+      "slug": "thermos",
+      "group": "camp",
+      "file": "thermos.png",
+      "author": "ajhgb",
+      "source_date": "2015-03-18",
+      "license": "CC0 1.0",
+      "source": "https://pixabay.com/photos/thermos-thermos-cup-cup-bear-677534/",
+      "source_copy": "https://github.com/Telecommunication-Telemedia-Assessment/ics-mr-communication-scenario-materials/blob/36fd076f84c86cfbc4afe663d5d7a06464568e26/S3_SurvivalGame/SurvivalItemImages/thermos.png",
+      "license_evidence": "https://github.com/Telecommunication-Telemedia-Assessment/ics-mr-communication-scenario-materials/blob/36fd076f84c86cfbc4afe663d5d7a06464568e26/S3_SurvivalGame/image_attributions.md",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "name": "2026-12-05-morning-thermos-wm.jpg",
+      "size": 211715,
+      "sha256": "bdf02cf725613ea1b4f069fc657d190769d6468745a6a38efa6bff42beaf598c",
+      "original_sha256": "44ce8c391ed083b1180117f24090620b2a6a70caa4eb347a09660802d3f06e66",
+      "watermark": {
+        "width_ratio": 0.2,
+        "opacity": 0.5,
+        "position": "bottom-right 3%",
+        "font": "Montserrat 600",
+        "color": "#555555",
+        "size": [
+          1150,
+          1150
+        ]
+      },
+      "changes": "Source image retained; square fit without crop, JPEG format, firm watermark; no synthetic image."
+    },
+    {
+      "day": "05",
+      "slot": "evening",
+      "slug": "flashlight",
+      "group": "camp",
+      "file": "torch.png",
+      "author": "KMJ (Nordelch), Roland Berger (retouch)",
+      "source_date": "2004; 2009 retouch",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Flashlight.jpg",
+      "source_copy": "https://github.com/Telecommunication-Telemedia-Assessment/ics-mr-communication-scenario-materials/blob/36fd076f84c86cfbc4afe663d5d7a06464568e26/S3_SurvivalGame/SurvivalItemImages/torch.png",
+      "license_evidence": "https://github.com/Telecommunication-Telemedia-Assessment/ics-mr-communication-scenario-materials/blob/36fd076f84c86cfbc4afe663d5d7a06464568e26/S3_SurvivalGame/image_attributions.md",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "name": "2026-12-05-evening-flashlight-wm.jpg",
+      "size": 60001,
+      "sha256": "86b80d7d63b1eac022915a88bfb539e6823d046153164d130ada094a75a9837c",
+      "original_sha256": "77fc0080dbbd6769e40d508ec24adb8dab8c41a2e947588ec8ecaa7db2586764",
+      "watermark": {
+        "width_ratio": 0.2005,
+        "opacity": 0.5,
+        "position": "bottom-right 3%",
+        "font": "Montserrat 600",
+        "color": "#555555",
+        "size": [
+          768,
+          768
+        ]
+      },
+      "changes": "Source image retained; square fit without crop, JPEG format, firm watermark; no synthetic image."
+    },
+    {
+      "day": "05",
+      "slot": "school",
+      "slug": "compass",
+      "group": "camp",
+      "file": "compass.png",
+      "author": "Efraimstochter",
+      "source_date": "2014-05-30",
+      "license": "CC0 1.0",
+      "source": "https://pixabay.com/photos/compass-north-compass-direction-356770/",
+      "source_copy": "https://github.com/Telecommunication-Telemedia-Assessment/ics-mr-communication-scenario-materials/blob/36fd076f84c86cfbc4afe663d5d7a06464568e26/S3_SurvivalGame/SurvivalItemImages/compass.png",
+      "license_evidence": "https://github.com/Telecommunication-Telemedia-Assessment/ics-mr-communication-scenario-materials/blob/36fd076f84c86cfbc4afe663d5d7a06464568e26/S3_SurvivalGame/image_attributions.md",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "name": "2026-12-05-school-compass-wm.jpg",
+      "size": 355222,
+      "sha256": "cfedcdf3e53cc408eb990618a7a99149ad9b2c7de5fd90ef5b05a8d121e47fa1",
+      "original_sha256": "51c1d8d9af8cfd9a7cf1e26cc7a3b4dd9ab5a37bd5d590df2ca83faeaa4b94cc",
+      "watermark": {
+        "width_ratio": 0.2,
+        "opacity": 0.5,
+        "position": "bottom-right 3%",
+        "font": "Montserrat 600",
+        "color": "#FFFFFF",
+        "size": [
+          1200,
+          1200
+        ]
+      },
+      "changes": "Source image retained; square fit without crop, JPEG format, firm watermark; no synthetic image."
+    },
+    {
+      "day": "05",
+      "slot": "school",
+      "slug": "binoculars",
+      "group": "camp",
+      "file": "binoculars.png",
+      "author": "Pixabay, image 685174",
+      "source_date": "2015-03-23",
+      "license": "CC0 1.0",
+      "source": "https://pixabay.com/photos/telescope-insight-outlook-view-685174/",
+      "source_copy": "https://github.com/Telecommunication-Telemedia-Assessment/ics-mr-communication-scenario-materials/blob/36fd076f84c86cfbc4afe663d5d7a06464568e26/S3_SurvivalGame/SurvivalItemImages/binoculars.png",
+      "license_evidence": "https://github.com/Telecommunication-Telemedia-Assessment/ics-mr-communication-scenario-materials/blob/36fd076f84c86cfbc4afe663d5d7a06464568e26/S3_SurvivalGame/image_attributions.md",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "name": "2026-12-05-school-binoculars-wm.jpg",
+      "size": 188289,
+      "sha256": "f572c5b8a689e29cbd2cd0565a7e87894389437e3d98e8422dedf45b4de3971f",
+      "original_sha256": "378101f515cd8124f8b400ddcea76602494ab87246a24ce1fb931c66513845d0",
+      "watermark": {
+        "width_ratio": 0.2,
+        "opacity": 0.5,
+        "position": "bottom-right 3%",
+        "font": "Montserrat 600",
+        "color": "#555555",
+        "size": [
+          1440,
+          1440
+        ]
+      },
+      "changes": "Source image retained; square fit without crop, JPEG format, firm watermark; no synthetic image."
+    },
+    {
+      "day": "05",
+      "slot": "school",
+      "slug": "rubberboots",
+      "group": "camp",
+      "file": "rubberboots.png",
+      "author": "Steinsky (original uploader; author unrecorded)",
+      "source_date": "2005",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wellies.jpg",
+      "source_copy": "https://github.com/Telecommunication-Telemedia-Assessment/ics-mr-communication-scenario-materials/blob/36fd076f84c86cfbc4afe663d5d7a06464568e26/S3_SurvivalGame/SurvivalItemImages/rubberboots.png",
+      "license_evidence": "https://github.com/Telecommunication-Telemedia-Assessment/ics-mr-communication-scenario-materials/blob/36fd076f84c86cfbc4afe663d5d7a06464568e26/S3_SurvivalGame/image_attributions.md",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "name": "2026-12-05-school-rubberboots-wm.jpg",
+      "size": 68264,
+      "sha256": "1d4d279215b477f0a2d6d6a6ad825d3e730514df996997ecccedac6314c60745",
+      "original_sha256": "09ab8cd505193e055d7c0fe4f0519e9c9bb95091070bafe9939d1ae37460a08f",
+      "watermark": {
+        "width_ratio": 0.2,
+        "opacity": 0.5,
+        "position": "bottom-right 3%",
+        "font": "Montserrat 600",
+        "color": "#555555",
+        "size": [
+          700,
+          700
+        ]
+      },
+      "changes": "Source image retained; square fit without crop, JPEG format, firm watermark; no synthetic image."
+    },
+    {
+      "day": "05",
+      "slot": "school",
+      "slug": "folding-spade",
+      "group": "camp",
+      "file": "foldingshovel.png",
+      "author": "BWikipedianer0001",
+      "source_date": "2010-12-28",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundeswehr_Feldspaten_mit_5-Farben-Tarndruck-Tasche.JPG",
+      "source_copy": "https://github.com/Telecommunication-Telemedia-Assessment/ics-mr-communication-scenario-materials/blob/36fd076f84c86cfbc4afe663d5d7a06464568e26/S3_SurvivalGame/SurvivalItemImages/foldingshovel.png",
+      "license_evidence": "https://github.com/Telecommunication-Telemedia-Assessment/ics-mr-communication-scenario-materials/blob/36fd076f84c86cfbc4afe663d5d7a06464568e26/S3_SurvivalGame/image_attributions.md",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "name": "2026-12-05-school-folding-spade-wm.jpg",
+      "size": 101849,
+      "sha256": "b17a14f443c4ddc29d8d29b9da4e38e98b216033d8c29ad4cc383c6c05b55b94",
+      "original_sha256": "aecb152e141d22225702e9bf43171d18ab1295c7ffea4229a6ee2cdf0c2b2ded",
+      "watermark": {
+        "width_ratio": 0.1997,
+        "opacity": 0.5,
+        "position": "bottom-right 3%",
+        "font": "Montserrat 600",
+        "color": "#555555",
+        "size": [
+          1202,
+          1202
+        ]
+      },
+      "changes": "Source image retained; square fit without crop, JPEG format, firm watermark; no synthetic image."
+    },
+    {
+      "day": "05",
+      "slot": "school",
+      "slug": "hammer",
+      "group": "camp",
+      "file": "hammer.png",
+      "author": "Maria_Domnina (adapted photo)",
+      "source_date": "2017-03-15",
+      "license": "CC0 1.0",
+      "source": "https://pixabay.com/photos/tools-work-repair-a-hammer-2145771/",
+      "source_copy": "https://github.com/Telecommunication-Telemedia-Assessment/ics-mr-communication-scenario-materials/blob/36fd076f84c86cfbc4afe663d5d7a06464568e26/S3_SurvivalGame/SurvivalItemImages/hammer.png",
+      "license_evidence": "https://github.com/Telecommunication-Telemedia-Assessment/ics-mr-communication-scenario-materials/blob/36fd076f84c86cfbc4afe663d5d7a06464568e26/S3_SurvivalGame/image_attributions.md",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "name": "2026-12-05-school-hammer-wm.jpg",
+      "size": 124227,
+      "sha256": "8f92b1b2024f510f372a29c8216c55fcb66eedae9e09fd7bbe836b8414f6f052",
+      "original_sha256": "f837f43cd570666897cfa2a354d56911d41fb6a80168481657c3e098eb2ff08c",
+      "watermark": {
+        "width_ratio": 0.2,
+        "opacity": 0.5,
+        "position": "bottom-right 3%",
+        "font": "Montserrat 600",
+        "color": "#555555",
+        "size": [
+          1440,
+          1440
+        ]
+      },
+      "changes": "Source image retained; square fit without crop, JPEG format, firm watermark; no synthetic image."
+    },
+    {
+      "day": "05",
+      "slot": "school",
+      "slug": "chocolate",
+      "group": "camp",
+      "file": "chocolate.png",
+      "author": "WikimediaImages",
+      "source_date": "2017-04-04",
+      "license": "CC0 1.0",
+      "source": "https://pixabay.com/photos/chocolate-candy-sugar-sweet-2201991/",
+      "source_copy": "https://github.com/Telecommunication-Telemedia-Assessment/ics-mr-communication-scenario-materials/blob/36fd076f84c86cfbc4afe663d5d7a06464568e26/S3_SurvivalGame/SurvivalItemImages/chocolate.png",
+      "license_evidence": "https://github.com/Telecommunication-Telemedia-Assessment/ics-mr-communication-scenario-materials/blob/36fd076f84c86cfbc4afe663d5d7a06464568e26/S3_SurvivalGame/image_attributions.md",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "name": "2026-12-05-school-chocolate-wm.jpg",
+      "size": 151819,
+      "sha256": "7124eca64da39bf3d589c7434939a8b5944b99a4f905c817bb17ce1cd769f81b",
+      "original_sha256": "276b12f39796be2af70792a00230cb315db1cb14caab3b27d1ce27df67d5ad79",
+      "watermark": {
+        "width_ratio": 0.2,
+        "opacity": 0.5,
+        "position": "bottom-right 3%",
+        "font": "Montserrat 600",
+        "color": "#555555",
+        "size": [
+          1440,
+          1440
+        ]
+      },
+      "changes": "Source image retained; square fit without crop, JPEG format, firm watermark; no synthetic image."
+    },
+    {
+      "day": "06",
+      "slot": "morning",
+      "slug": "keyboard-computer",
+      "group": "pi",
+      "file": "400.jpg",
+      "author": "Raspberry Pi Documentation",
+      "source_date": "documentation snapshot 2026-12-02; capture date not given",
+      "license": "CC BY-SA 4.0",
+      "source": "https://www.raspberrypi.com/products/raspberry-pi-400-unit/",
+      "source_copy": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/documentation/asciidoc/computers/raspberry-pi/images/400.jpg",
+      "license_evidence": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/README.md",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "name": "2026-12-06-morning-keyboard-computer-wm.jpg",
+      "size": 300146,
+      "sha256": "46118a83dcedaef262fd240c92241aab96500e745b787c7b9a2172a114ab5c40",
+      "original_sha256": "c5c3088a87cee1deb24bd8968e99cb274cdf2adba5510645d5bb71b06490e13c",
+      "watermark": {
+        "width_ratio": 0.2,
+        "opacity": 0.5,
+        "position": "bottom-right 3%",
+        "font": "Montserrat 600",
+        "color": "#555555",
+        "size": [
+          1440,
+          1440
+        ]
+      },
+      "changes": "Source image retained; square fit without crop, JPEG format, firm watermark; no synthetic image."
+    },
+    {
+      "day": "06",
+      "slot": "evening",
+      "slug": "camera-lens-mount",
+      "group": "pi",
+      "file": "hq-camera.jpg",
+      "author": "Raspberry Pi Documentation",
+      "source_date": "documentation snapshot 2026-12-02; capture date not given",
+      "license": "CC BY-SA 4.0",
+      "source": "https://www.raspberrypi.com/documentation/accessories/high-quality-camera.html",
+      "source_copy": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/documentation/asciidoc/accessories/camera/images/hq.jpg",
+      "license_evidence": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/README.md",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "name": "2026-12-06-evening-camera-lens-mount-wm.jpg",
+      "size": 86636,
+      "sha256": "6c320d05336df423aa0987d386665208bb4f432a2573eade131c74da04bb1033",
+      "original_sha256": "b9cbc366e0b0b3493f45e04d3c919f69cb9732fd110744a6de60ced31b7d08ef",
+      "watermark": {
+        "width_ratio": 0.2002,
+        "opacity": 0.5,
+        "position": "bottom-right 3%",
+        "font": "Montserrat 600",
+        "color": "#555555",
+        "size": [
+          1024,
+          1024
+        ]
+      },
+      "changes": "Source image retained; square fit without crop, JPEG format, firm watermark; no synthetic image."
+    },
+    {
+      "day": "07",
+      "slot": "morning",
+      "slug": "computer-board",
+      "group": "pi",
+      "file": "pi5.jpg",
+      "author": "Raspberry Pi Documentation",
+      "source_date": "documentation snapshot 2026-12-02; capture date not given",
+      "license": "CC BY-SA 4.0",
+      "source": "https://www.raspberrypi.com/documentation/computers/sbcs.html",
+      "source_copy": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/documentation/asciidoc/computers/raspberry-pi/images/5.jpg",
+      "license_evidence": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/README.md",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "name": "2026-12-07-morning-computer-board-wm.jpg",
+      "size": 424504,
+      "sha256": "2e5d88aa804c398c179da8db0028a73fb05687c19b5a885a198a1339aa3b44d0",
+      "original_sha256": "34a6e6fe7cb7193983f9a65d15b3c61c084f1d9ade302aa064132bab44ab20cf",
+      "watermark": {
+        "width_ratio": 0.2,
+        "opacity": 0.5,
+        "position": "bottom-right 3%",
+        "font": "Montserrat 600",
+        "color": "#555555",
+        "size": [
+          1440,
+          1440
+        ]
+      },
+      "changes": "Source image retained; square fit without crop, JPEG format, firm watermark; no synthetic image."
+    },
+    {
+      "day": "07",
+      "slot": "evening",
+      "slug": "nvme-adapter",
+      "group": "pi",
+      "file": "m2-hat.jpg",
+      "author": "Raspberry Pi Documentation",
+      "source_date": "documentation snapshot 2026-12-02; capture date not given",
+      "license": "CC BY-SA 4.0",
+      "source": "https://www.raspberrypi.com/documentation/accessories/m2-hat-plus.html",
+      "source_copy": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/documentation/asciidoc/accessories/m2-hat-plus/images/m2-hat-plus.jpg",
+      "license_evidence": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/README.md",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "name": "2026-12-07-evening-nvme-adapter-wm.jpg",
+      "size": 168881,
+      "sha256": "d893e7309639e12edc73bc9f9eb655fcc9fee0413dad4c23277b9a95f975176a",
+      "original_sha256": "977424c0eda126c8f5e7b1cb3ffa1c4da7bc2686d0700928509b6dca406cb2d7",
+      "watermark": {
+        "width_ratio": 0.2,
+        "opacity": 0.5,
+        "position": "bottom-right 3%",
+        "font": "Montserrat 600",
+        "color": "#555555",
+        "size": [
+          1000,
+          1000
+        ]
+      },
+      "changes": "Source image retained; square fit without crop, JPEG format, firm watermark; no synthetic image."
+    },
+    {
+      "day": "07",
+      "slot": "school",
+      "slug": "zero2w",
+      "group": "pi",
+      "file": "zero2.jpg",
+      "author": "Raspberry Pi Documentation",
+      "source_date": "documentation snapshot 2026-12-02; capture date not given",
+      "license": "CC BY-SA 4.0",
+      "source": "https://www.raspberrypi.com/documentation/computers/zero.html",
+      "source_copy": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/documentation/asciidoc/computers/raspberry-pi/images/zero-2-w.jpg",
+      "license_evidence": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/README.md",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "name": "2026-12-07-school-zero2w-wm.jpg",
+      "size": 293511,
+      "sha256": "c860e8efa7cd7aeed710ef4bca00c70542815aaaa3a734fb62f3b548a27ef199",
+      "original_sha256": "11ee342412e38d79a01b7b780bbecec268704befa9bcaa2e27f730adb065171f",
+      "watermark": {
+        "width_ratio": 0.2,
+        "opacity": 0.5,
+        "position": "bottom-right 3%",
+        "font": "Montserrat 600",
+        "color": "#555555",
+        "size": [
+          1440,
+          1440
+        ]
+      },
+      "changes": "Source image retained; square fit without crop, JPEG format, firm watermark; no synthetic image."
+    },
+    {
+      "day": "07",
+      "slot": "school",
+      "slug": "camera3",
+      "group": "pi",
+      "file": "camera3.jpg",
+      "author": "Raspberry Pi Documentation",
+      "source_date": "documentation snapshot 2026-12-02; capture date not given",
+      "license": "CC BY-SA 4.0",
+      "source": "https://www.raspberrypi.com/documentation/accessories/camera-module-3.html",
+      "source_copy": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/documentation/asciidoc/accessories/camera/images/cm3.jpg",
+      "license_evidence": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/README.md",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "name": "2026-12-07-school-camera3-wm.jpg",
+      "size": 63466,
+      "sha256": "1aca022490625d0108358d3880ee3c5daa34f8e524c0fe894a4788f9cfc4e90c",
+      "original_sha256": "84444e5eeac29682a3e7b15bf91b0f9e457ba04ee3138cc99462cd4cce391792",
+      "watermark": {
+        "width_ratio": 0.2002,
+        "opacity": 0.5,
+        "position": "bottom-right 3%",
+        "font": "Montserrat 600",
+        "color": "#555555",
+        "size": [
+          1024,
+          1024
+        ]
+      },
+      "changes": "Source image retained; square fit without crop, JPEG format, firm watermark; no synthetic image."
+    },
+    {
+      "day": "07",
+      "slot": "school",
+      "slug": "display",
+      "group": "pi",
+      "file": "touchdisplay.jpg",
+      "author": "Raspberry Pi Documentation",
+      "source_date": "documentation snapshot 2026-12-02; capture date not given",
+      "license": "CC BY-SA 4.0",
+      "source": "https://www.raspberrypi.com/documentation/accessories/touch-display-2.html",
+      "source_copy": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/documentation/asciidoc/accessories/touch-display-2/images/touch-display-2-hero.jpg",
+      "license_evidence": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/README.md",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "name": "2026-12-07-school-display-wm.jpg",
+      "size": 137059,
+      "sha256": "4f44158b39408531e8ece99295a0c15ca5d794f681d1851d49646ccf3f84c3f0",
+      "original_sha256": "40781a6a0e8244a832edc652242f2541b70b6fd0b8c451c29d0b64155f800016",
+      "watermark": {
+        "width_ratio": 0.2002,
+        "opacity": 0.5,
+        "position": "bottom-right 3%",
+        "font": "Montserrat 600",
+        "color": "#555555",
+        "size": [
+          1024,
+          1024
+        ]
+      },
+      "changes": "Source image retained; square fit without crop, JPEG format, firm watermark; no synthetic image."
+    },
+    {
+      "day": "07",
+      "slot": "school",
+      "slug": "sd-card",
+      "group": "pi",
+      "file": "sdcard.jpg",
+      "author": "Raspberry Pi Documentation",
+      "source_date": "documentation snapshot 2026-12-02; capture date not given",
+      "license": "CC BY-SA 4.0",
+      "source": "https://www.raspberrypi.com/documentation/",
+      "source_copy": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/documentation/asciidoc/accessories/sd-cards/images/sd-hero.jpg",
+      "license_evidence": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/README.md",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "name": "2026-12-07-school-sd-card-wm.jpg",
+      "size": 238539,
+      "sha256": "9322893710b4dfc45b75f6784c98855dd8eaf3e2bbababda2a9ec8f175fc30ac",
+      "original_sha256": "5ec78a0e1c1eb4a50b2f271972850997ee30b89bdadf0b548430e990ab8f3e16",
+      "watermark": {
+        "width_ratio": 0.2,
+        "opacity": 0.5,
+        "position": "bottom-right 3%",
+        "font": "Montserrat 600",
+        "color": "#555555",
+        "size": [
+          1080,
+          1080
+        ]
+      },
+      "changes": "Source image retained; square fit without crop, JPEG format, firm watermark; no synthetic image."
+    },
+    {
+      "day": "07",
+      "slot": "school",
+      "slug": "sense-hat",
+      "group": "pi",
+      "file": "sensehat.jpg",
+      "author": "Raspberry Pi Documentation",
+      "source_date": "documentation snapshot 2026-12-02; capture date not given",
+      "license": "CC BY-SA 4.0",
+      "source": "https://www.raspberrypi.com/documentation/accessories/sense-hat.html",
+      "source_copy": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/documentation/asciidoc/accessories/sense-hat/images/Sense-HAT.jpg",
+      "license_evidence": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/README.md",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "name": "2026-12-07-school-sense-hat-wm.jpg",
+      "size": 229100,
+      "sha256": "0ee2cd54f891599669eb33325cc643f6b2707cac2c4d6244083b213468257bc5",
+      "original_sha256": "b38e900378b96b25900e8e3553b74022b231af0c1665950fe22005837c657abd",
+      "watermark": {
+        "width_ratio": 0.2,
+        "opacity": 0.5,
+        "position": "bottom-right 3%",
+        "font": "Montserrat 600",
+        "color": "#555555",
+        "size": [
+          1000,
+          1000
+        ]
+      },
+      "changes": "Source image retained; square fit without crop, JPEG format, firm watermark; no synthetic image."
+    },
+    {
+      "day": "07",
+      "slot": "school",
+      "slug": "bumper",
+      "group": "pi",
+      "file": "bumper.jpg",
+      "author": "Raspberry Pi Documentation",
+      "source_date": "documentation snapshot 2026-12-02; capture date not given",
+      "license": "CC BY-SA 4.0",
+      "source": "https://www.raspberrypi.com/documentation/",
+      "source_copy": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/documentation/asciidoc/accessories/bumper/images/bumper.jpg",
+      "license_evidence": "https://github.com/raspberrypi/documentation/blob/dca9d9cedacc285d6376b89a3079dfea04a304d2/README.md",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "name": "2026-12-07-school-bumper-wm.jpg",
+      "size": 178867,
+      "sha256": "31c5b45cbc8b3c8224aa5d10b505bb21733e15634080aeae061ec77a35aa9a65",
+      "original_sha256": "712db441335c3cb9380a5cd0cd99f4896c416743a563127406af4e077eecad84",
+      "watermark": {
+        "width_ratio": 0.2,
+        "opacity": 0.5,
+        "position": "bottom-right 3%",
+        "font": "Montserrat 600",
+        "color": "#555555",
+        "size": [
+          1080,
+          1080
+        ]
+      },
+      "changes": "Source image retained; square fit without crop, JPEG format, firm watermark; no synthetic image."
+    }
+  ]
+}
