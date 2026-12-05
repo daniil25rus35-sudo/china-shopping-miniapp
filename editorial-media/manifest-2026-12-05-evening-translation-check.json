@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-05",
+  "slot": "evening",
+  "slug": "translation-check",
+  "images": [
+    {
+      "filename": "2026-12-05-evening-translation-check.jpg",
+      "image_sha256": "bdd826cdefef1f2dbdcb283f039b898356a6ce12be766faee77422c95c93a65f",
+      "source": "https://raw.githubusercontent.com/daniil25rus35-sudo/china-shopping-miniapp/b7173295614ed8f5ac204d737e3816889f3d8371/editorial-media/approved-input/2026-12-05-evening-translation-check.jpg",
+      "credit": "Оригинальное пользовательское изображение с маркировкой OHO SUNSHINE из одобренного пакета CHINA SHOPPING 05.12.2026 (final/01_ai_translation_glasses.jpg); отдельный внешний автор не указан, модель и функции не утверждаются."
+    }
+  ],
+  "failed": []
+}
