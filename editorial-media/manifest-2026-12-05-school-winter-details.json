@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-05",
+  "slot": "school",
+  "slug": "winter-details",
+  "images": [
+    {
+      "filename": "2026-12-05-school-winter-details-01.jpg",
+      "image_sha256": "7cd5846fad92361f9ada14c543ea23ca1b11949f83107b0abb64a869e863dfa4",
+      "source": "https://raw.githubusercontent.com/daniil25rus35-sudo/china-shopping-miniapp/227a5fa07c6fc73e9163b3f4123402e8380759b1/editorial-media/approved-input/2026-12-05-school-massage-gun.jpg",
+      "credit": "Одобренный владельцем контент-банк CHINA SHOPPING, 05.12.2026; final/02_heated_massage_gun.jpg (исходный внешний автор не указан)."
+    },
+    {
+      "filename": "2026-12-05-school-winter-details-02.jpg",
+      "image_sha256": "f58f4aa872ef3f1c64ebd3af15ca0b705015be79e624967b3c5f02feb2d07640",
+      "source": "https://raw.githubusercontent.com/daniil25rus35-sudo/china-shopping-miniapp/227a5fa07c6fc73e9163b3f4123402e8380759b1/editorial-media/approved-input/2026-12-05-school-heated-scarf.jpg",
+      "credit": "Одобренный владельцем контент-банк CHINA SHOPPING, 05.12.2026; final/03_usb_heated_scarf.jpg (исходный внешний автор не указан)."
+    },
+    {
+      "filename": "2026-12-05-school-winter-details-03.jpg",
+      "image_sha256": "8fb94ea1172ea5982d663b2802f5c0c3d4666e47ffd9cd497ec0479a49a42e56",
+      "source": "https://raw.githubusercontent.com/daniil25rus35-sudo/china-shopping-miniapp/227a5fa07c6fc73e9163b3f4123402e8380759b1/editorial-media/approved-input/2026-12-05-school-item-tag.jpg",
+      "credit": "Одобренный владельцем контент-банк CHINA SHOPPING, 05.12.2026; final/04_gps_tracker_keychain.jpg (исходный внешний автор не указан)."
+    },
+    {
+      "filename": "2026-12-05-school-winter-details-04.jpg",
+      "image_sha256": "b7fe8cc0321c7ef4547dbfdbb79232074cde0eec3f8f2d0588aab88abc19f99b",
+      "source": "https://raw.githubusercontent.com/daniil25rus35-sudo/china-shopping-miniapp/227a5fa07c6fc73e9163b3f4123402e8380759b1/editorial-media/approved-input/2026-12-05-school-desktop-heater.jpg",
+      "credit": "Одобренный владельцем контент-банк CHINA SHOPPING, 05.12.2026; final/05_desktop_flame_heater.jpg (исходный внешний автор не указан)."
+    },
+    {
+      "filename": "2026-12-05-school-winter-details-05.jpg",
+      "image_sha256": "271dc8ee8ad07c6482f3e8ec68650447de9f60a9786d262f911846387fbc23c7",
+      "source": "https://raw.githubusercontent.com/daniil25rus35-sudo/china-shopping-miniapp/227a5fa07c6fc73e9163b3f4123402e8380759b1/editorial-media/approved-input/2026-12-05-school-winter-jacket.jpg",
+      "credit": "Одобренный владельцем контент-банк CHINA SHOPPING, 05.12.2026; final/06_short_puffer_jacket.jpg (исходный внешний автор не указан)."
+    },
+    {
+      "filename": "2026-12-05-school-winter-details-06.jpg",
+      "image_sha256": "c765c8af4b578c33adbd9660ca25f5ec271a25b3af5f16b03b74261751761949",
+      "source": "https://raw.githubusercontent.com/daniil25rus35-sudo/china-shopping-miniapp/227a5fa07c6fc73e9163b3f4123402e8380759b1/editorial-media/approved-input/2026-12-05-school-crossbody-bag.jpg",
+      "credit": "Одобренный владельцем контент-банк CHINA SHOPPING, 05.12.2026; final/10_techwear_crossbody_bag.jpg (исходный внешний автор не указан)."
+    }
+  ],
+  "failed": []
+}
