@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-15",
+  "slot": "school",
+  "slug": "coat-measurements",
+  "photos": [
+    {
+      "local": "2026-12-15-school-9776455.jpg",
+      "sha256": "993000b455d8a31a6ed929089d542b041cbeedffb9375d64f25b0f6f18ad19fa",
+      "rights_confirmed": true,
+      "source": "https://www.pexels.com/photo/coat-hanging-on-wall-9776455/",
+      "credit": "Фотография Pexels, Pexels License. Автор указан на странице снимка."
+    },
+    {
+      "local": "2026-12-15-school-6461399.jpg",
+      "sha256": "0f0082fad21c3b08ad7c4f9472164718d795984551398aaff7063be7ee87ad96",
+      "rights_confirmed": true,
+      "source": "https://www.pexels.com/photo/a-measuring-tape-with-centimeter-details-6461399/",
+      "credit": "Фотография Pexels, Pexels License. Автор указан на странице снимка."
+    },
+    {
+      "local": "2026-12-15-school-6461072.jpg",
+      "sha256": "d4760ad9302dd6bbfeedfad6a895079c92860d512944c9114cf95665b3301b2d",
+      "rights_confirmed": true,
+      "source": "https://www.pexels.com/photo/a-tailor-using-a-measuring-tape-6461072/",
+      "credit": "Фотография Pexels, Pexels License. Автор указан на странице снимка."
+    },
+    {
+      "local": "2026-12-15-school-8769354.jpg",
+      "sha256": "e1ff1563e84c2094f5c99dda83b4270e64881b4965cb1242564fa990f7affd29",
+      "rights_confirmed": true,
+      "source": "https://www.pexels.com/photo/a-woman-in-sweater-measuring-a-man-s-shoulder-using-a-measuring-tape-8769354/",
+      "credit": "Фотография Pexels, Pexels License. Автор указан на странице снимка."
+    },
+    {
+      "local": "2026-12-15-school-17833394.jpg",
+      "sha256": "b7b8b5ef06bc5ded4bc2017955c5f21185b3bc83998e75d8a8d981883a3dab1e",
+      "rights_confirmed": true,
+      "source": "https://www.pexels.com/photo/tailor-hand-holding-measure-17833394/",
+      "credit": "Фотография Pexels, Pexels License. Автор указан на странице снимка."
+    },
+    {
+      "local": "2026-12-15-school-6615665.jpg",
+      "sha256": "523b2d4ebd33b03cf3bf98006587fd119add452f60001373db68d08805d6e264",
+      "rights_confirmed": true,
+      "source": "https://www.pexels.com/photo/close-up-of-a-winter-coat-6615665/",
+      "credit": "Фотография Pexels, Pexels License. Автор указан на странице снимка."
+    }
+  ]
+}
